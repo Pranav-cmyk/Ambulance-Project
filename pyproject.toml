@@ -1,0 +1,13 @@
+[project]
+name = "shaya"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-genai>=1.73.1",
+    "gpiozero>=2.0.1",
+    "pillow>=12.2.0",
+    "pydantic>=2.13.3",
+    "python-dotenv>=1.2.2",
+]
